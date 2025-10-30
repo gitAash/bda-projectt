@@ -1,0 +1,5 @@
+pyspark==3.4.1
+kafka-python==2.0.2
+pandas==2.2.2
+joblib==1.4.2
+scikit-learn==1.4.2
